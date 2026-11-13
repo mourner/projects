@@ -54,6 +54,7 @@ Project | Role | ★ | Description
 [webgl-wind](https://github.com/mapbox/webgl-wind) | author | 1.1k | WebGL-powered wind particle visualization.
 [simpleheat](https://github.com/mourner/simpleheat) | author | 1k | Tiny JavaScript library for drawing heatmaps with Canvas.
 [Leaflet.heat](https://github.com/Leaflet/Leaflet.heat) | author | 1.7k | Simple, fast heatmap plugin for Leaflet.
+[Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster) | core dev | 4.2k | Fast, animated marker clustering for Leaflet.
 [bullshit.js](https://github.com/mourner/bullshit.js) | author | 1.9k | Bookmarklet to expose bullshit on web pages.
 [road-orientation-map](https://github.com/mourner/road-orientation-map) | author | 0.3k | A visualization of road orientations on an interactive map.
 [claudefiles](https://github.com/mourner/claudefiles) | author | | Tiny Claude Code efficiency kit (status line & guard hook).
