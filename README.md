@@ -33,7 +33,7 @@ Project | Role | ★ | Description
 [delatin](https://github.com/mapbox/delatin) | author | 0.3k | Fast terrain meshing via Delaunay-based greedy triangulation.
 [d3-delaunay](https://github.com/d3/d3-delaunay) | core&nbsp;dev | 0.7k | Fast Voronoi diagram library for 2D points (based on Delaunator).
 [delaunator-rs](https://github.com/mourner/delaunator-rs) | author | 0.3k | A port of Delaunator to Rust.
-[earcut.hpp](https://github.com/mapbox/earcut.hpp) | core&nbsp;dev | 1k | C++11 port of Earcut.
+[earcut.hpp](https://github.com/mapbox/earcut.hpp) | core&nbsp;dev | 1.1k | C++11 port of Earcut.
 [geoflatbush](https://github.com/mourner/geoflatbush) | author | | Geographic queries for Flatbush.
 [geokdbush](https://github.com/mourner/geokdbush) | author | 0.4k | Geographic kNN queries for kdbush.
 [rbush-knn](https://github.com/mourner/rbush-knn) | author | | kNN search plugin for RBush.
