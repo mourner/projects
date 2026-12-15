@@ -12,7 +12,7 @@ Project | Role | ★ | Description
 [suncalc](https://github.com/mourner/suncalc) | author | 3.5k | Tiny library for calculating sun/moon positions and phases.
 [flatbush](https://github.com/mourner/flatbush) | author | 1.6k | Fast static spatial index for 2D rectangles and points.
 [rbush](https://github.com/mourner/rbush) | author | 2.8k | Fast dynamic R-tree-based 2D spatial index.
-[delaunator](https://github.com/mapbox/delaunator) | author | 2.6k | The fastest JS Delaunay triangulation library for 2D points.
+[delaunator](https://github.com/mapbox/delaunator) | author | 2.7k | The fastest JS Delaunay triangulation library for 2D points.
 [earcut](https://github.com/mapbox/earcut) | author | 2.6k | The fastest and smallest JS polygon triangulation library.
 [supercluster](https://github.com/mapbox/supercluster) | author | 2.4k | Fast geospatial point clustering library.
 [geojson-vt](https://github.com/mapbox/geojson-vt) | author | 2.1k | Fast tile-based geospatial index for GeoJSON data.
